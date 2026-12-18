@@ -1,6 +1,6 @@
 /*
- * Name: [Your Name]
- * Section: [Your Section]
+ * Name: [Fritzhyrrie R. Yordan]
+ * Section: [B182.1]
  * Description: Reads 6 quiz scores and computes sum, average, highest, lowest, and count above average.
  */
 
