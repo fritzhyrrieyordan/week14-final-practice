@@ -1,8 +1,5 @@
-/*
- * Name: [Fritzhyrrie R. Yordan]
- * Section: [B182.1]
- * Description: Demonstrates linear search and bubble sort on a 1D integer array.
- */
+// Name: [Fritzhyrrie R. Yordan]
+// Section: [B182.1]
 
 #include <stdio.h>
 

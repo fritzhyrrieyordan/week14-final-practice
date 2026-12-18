@@ -1,8 +1,5 @@
-/*
- * Name: [Fritzhyrrie R. Yordan]
- * Section: [B182.1]
- * Description: Uses structs and string functions (strlen, strcspn, strcmp) to manage and search student records.
- */
+// Name: [Fritzhyrrie R. Yordan]
+// Section: [B182.1]
 
 #include <stdio.h>
 #include <string.h>
