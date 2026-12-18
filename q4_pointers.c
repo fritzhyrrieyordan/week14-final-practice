@@ -1,5 +1,5 @@
-//Name: [Fritzhyrrie R. Yordan]
-//Section: [B182.1]
+// Name: [Fritzhyrrie R. Yordan]
+// Section: [B182.1]
  
 
 #include <stdio.h>
